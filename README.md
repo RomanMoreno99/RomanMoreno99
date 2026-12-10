@@ -1,16 +1,23 @@
-## Hi there 👋
+¡Hola! Soy Román Moreno 👋
 
-<!--
-**RomanMoreno99/RomanMoreno99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer | Junior
 
-Here are some ideas to get you started:
+Soy desarrollador Full Stack, graduado de la Tecnicatura Universitaria en Programación de la UTN. Me interesa el desarrollo de aplicaciones web, la tecnología y el aprendizaje continuo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Tecnologías y herramientas
+
+* Frontend: HTML5, CSS3, JavaScript, React.
+* Backend: Python, FastAPI, Node.js, Express.
+* Bases de datos: MySQL, MongoDB.
+* Herramientas: Git, GitHub, VS Code.
+
+👨‍💻 Sobre mí
+
+* 🎓 Cursada finalizada de la Tecnicatura Universitaria en Programación.
+* 🔨 Experiencia desarrollando proyectos individuales y en equipo.
+* 📚 Siempre aprendiendo nuevas tecnologías.
+* 🎯 En búsqueda de nuevos desafíos y oportunidades en desarrollo de software.
+
+📫 Contacto
+
+* LinkedIn: https://www.linkedin.com/in/roman-moreno99/
